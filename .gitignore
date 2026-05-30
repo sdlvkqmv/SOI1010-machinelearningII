@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 대용량 학습 데이터 (CIFAR-10) - 340MB
+과제2/data/
+
+# 대용량 학습 데이터 (Artworks 이미지/텐서) - 4.4GB
+# CSV 파일(레이블, 제출 기록)은 유지
+과제3/data/*
+!과제3/data/*.csv
+!과제3/data/submission/
+과제3/artworks-artist-classification-soi-1010-2024.zip
