@@ -11,6 +11,10 @@ __pycache__/
 *.pyc
 *.pyo
 
+# 보고서
+*.pdf
+*.docx
+
 # 대용량 학습 데이터 (CIFAR-10) - 340MB
 과제2/data/
 
